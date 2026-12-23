@@ -1,0 +1,3 @@
+# Keep private source documents and macOS files off GitHub
+*.pdf
+.DS_Store
